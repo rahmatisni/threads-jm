@@ -1,0 +1,16 @@
+{
+  "name": "proyek-sentimen-tol-threads",
+  "private": true,
+  "description": "Crawling Threads dengan Playwright untuk analisis sentimen layanan jalan tol",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "login": "node crawl.js --login",
+    "crawl": "node crawl.js",
+    "balasan": "node crawl.js --balasan"
+  },
+  "dependencies": {
+    "playwright": "1.65.1"
+  }
+}

@@ -1,0 +1,7 @@
+.env
+.threads-profile/
+node_modules/
+data/
+outputs/
+.indobert_tmp/
+__pycache__/
